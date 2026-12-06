@@ -65,7 +65,7 @@
     "@ongov/ontario-design-system-component-library": "5.0.0",
     "@ongov/ontario-design-system-global-styles": "5.0.0",
     "@prettier/plugin-xml": "^3.4.2",
-    "@qhealth-design-system/core": "1.18.4",
+    "@qhealth-design-system/core": "1.25.0",
     "@sa11y/jest": "^8.0.0",
     "@salesforce/eslint-config-lwc": "^4.1.1",
     "@salesforce/eslint-plugin-lightning": "^2.0.0",
